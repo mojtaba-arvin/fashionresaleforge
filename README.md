@@ -1,4 +1,22 @@
-# GitHub Repository Bootstrap
+# FashionResaleForge
+
+FashionResaleForge is a product concept for second-hand fashion discovery and resale. It explores how shoppers can discover relevant pre-owned items, how individuals and merchants can make inventory discoverable, and how product matching and styling may support better resale experiences.
+
+The operating model remains open: this may become a consumer marketplace, a discovery layer that directs shoppers to sellers, or a tool for merchants and resale operators. No model is selected.
+
+## Product documentation
+
+- [Product overview](docs/product-overview.md)
+- [Product scope](docs/product-scope.md)
+- [Competitive landscape](docs/competitive-landscape.md)
+- [Naming and brand](docs/naming-and-brand.md)
+- [Discovery and validation](docs/discovery-and-validation.md)
+- [Product documentation index](docs/README.md)
+
+No customer validation, authentication guarantee, transaction protection, production readiness, or measured environmental impact is claimed. No architecture, implementation technology, storage, payment provider, deployment, distribution, or release decision is made.
+
+## Repository template and engineering foundation
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
