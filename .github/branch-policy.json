@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "branch_pattern": "^(?:feat|fix|test|docs|refactor|perf|ci|build|chore|audit|quality)/issue-[1-9][0-9]*(?:-recovery-[1-9][0-9]*)?$",
+  "preferred_branch_template": "chore/issue-{issue_number}",
+  "validator": {
+    "path": "scripts/check_branch_name.py",
+    "sha256": "0393031fdc5a728a0468ef5926d88dd9319948bd887a772d20420c0afc002325"
+  },
+  "bound_files": {
+    ".agents/skills/branch-naming/SKILL.md": "6ddb26d9b2c4e6544ab92e16b90f4bdbfe07101a632c0c6955d2d017effd65a5",
+    ".codex/hooks.json": "3d37f3bf3103db882fe48bbd7aa85103283388fed4804095706022a6a1cceff9",
+    ".github/hooks/branch-name-enforcement.json": "ce468d3d7e4e9cbef3fba508a71cdb5b6cec8864f5df2a988c15c524ce1a6be8",
+    ".github/workflows/branch-name-enforcement.yml": "7407851414baaef50c1dd36f6c6d85a6ce475cb04b2249ee5843f2bee665bf93",
+    "docs/architecture/branch-naming-agent-enforcement.md": "04b0b5d782c820a4325766f8886dca117eba214424f9a4b1f1a6ba5a153b455b",
+    "docs/branch-naming-policy.md": "c40fd973f4d90d7743fd96366482e025fb9090de6621c75a83f9a40e26124e9e",
+    "docs/migrations/1.0.0-branch-naming.md": "a72fccb21470b5c3004c350c9d9fdd6c88ed62deb3ad77ac86a73b0fc8504be1",
+    "scripts/agent_branch_name_hook.py": "dcb7cafffbbdcfb1b76e8d9bea7f2ab668f208ee77a4755d7ebebf26025a3fd7",
+    "scripts/check_branch_name.py": "0393031fdc5a728a0468ef5926d88dd9319948bd887a772d20420c0afc002325",
+    "scripts/enforce_branch_name.py": "7f89ef36d94737733333d9a441557d648898bf0d36f0e62b7c959c60d58921ba",
+    "scripts/github-repository-bootstrap/pending_actions.py": "a5527a655a8b0267301be1db0e2b8c15d5035864d4d5698c9f85b7b1d22daf3d"
+  }
+}
